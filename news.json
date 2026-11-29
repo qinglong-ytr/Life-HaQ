@@ -1,6 +1,53 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "days": [
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "cat": "金利",
+     "title": "こどもと考えるお金の話 金利ってなに？ 銀行のやくわりは？",
+     "body": "金利や為替は、ローンの返済額や外国資産の評価額に影響します。1日の動きより数か月の流れで見るのがおすすめです。",
+     "src": "朝日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGT3BDdllGdFlJR1pLbF91S0U0QjFydGJRVkJqV3pBMm5LY0JxQ0ItQmY2anVTX0JGcjVrczBrZy1CVlppTVc1SktValdfYk5kZjhxWk9FUFVVLV9pMjYwdHh1LWRQWFU?oc=5"
+    },
+    {
+     "cat": "NISA",
+     "title": "NISAが3000万口座を突破 「若年層」による再加速と今後",
+     "body": "制度の変更は施行日と対象者が大事です。手続きが必要かどうかは金融機関の案内でも確認できます。",
+     "src": "TBS NEWS DIG",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NVUVucDNZenh0ZjM4dHFOZko5YkQzdldYSTVYM2hUSmV5eTcycFhqWDRNcTlqWHk2RkJDZ0NNRG1ISUdGREM0QVdWbThtQkpGZ1VWeGRITGtlVDhoSnZNaHpIMm1KaUk?oc=5"
+    },
+    {
+     "cat": "税金",
+     "title": "社説：税制改正論議 暮らしに安心もたらせるよう",
+     "body": "税制の変更は、決まってから実際に始まるまで時間があります。いつから・誰が対象かをチェックしておきましょう。",
+     "src": "読売新聞",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pdi1sNUtjY1JheThQT1hIVHNwVzdlWkNmR3F5T2hHaXRFU2h4VllUUkpXQ096OTJrajR0Zk0tdlNLSFRIeFN3cGhQbmhmVWdRY1otUi1hMVA4dGllNDhOWTFsME11WlE?oc=5"
+    },
+    {
+     "cat": "不動産",
+     "title": "金利の低い住宅ローンに借り換えればお得なのか…FPの試算でわかった｢返済総額57万円減でも損する｣理由",
+     "body": "住宅ローンや家賃は家計の中で一番大きな固定費です。金利タイプごとの返済額の違いも試算しておくと安心です。",
+     "src": "ライブドアニュース",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xM2xDTHhnNU80YXBrLV95U0c5U1NzLU0zZ3JlYjEyVHdaa2kwamRCQ25NMjZVSE0xN1BIdWVscE84QXYyRHhyb3lBX1JpeGVmZGlwaVZ1cVVLcUtWMHgw?oc=5"
+    },
+    {
+     "cat": "キャリア",
+     "title": "インフレ下の春闘、賃上げ波及の条件は 「生産性向上へ労使協議を」",
+     "body": "賃金や求人の動きは転職のタイミングにも関わります。今の市場価値を知る材料にしましょう。",
+     "src": "日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zc0VMbW5iME1nOGVMRExkb2x6WFhDRkc3TFhtSXIyUlVISWVqVGM1RlNNTENYNGVLRTB1cGVfLU1fVXpHVVZueC00dEV3ZXpERUJNMXZuRTNuTDMzUVdOUndXR2ppTFZaUkh0bQ?oc=5"
+    },
+    {
+     "cat": "暮らし",
+     "title": "『金融パワーランキング』が「厚生年金の平均受給額が高い都道府県ランキング」を発表 47都道府県の2025年3月末データ（PR TIMES）",
+     "body": "物価や社会保険料の変化は手取りに直結します。固定費の見直しとあわせてチェックしておきましょう。",
+     "src": "毎日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14NFBkSUlwNXRoQlZKNU5PUTdPOHl4OTJTQ3lhdWNsUTBLWG1aN05fbUlKbGdzdXVyY1NYTDVWVi1aSWJEZGoyeDQyWHFJZlcxeXR5MVJDRDlBUXl5UFdaUWVnMEVjaHE3?oc=5"
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "items": [
@@ -278,53 +325,6 @@
      "cat": "暮らし",
      "title": "氷河期世代の正社員率は改善も…賃金と年金水準に広がる格差 | TBS CROSS DIG with Bloomberg",
      "body": "物価や社会保険料の変化は手取りに直結します。固定費の見直しとあわせてチェックしておきましょう。",
-     "src": "TBS NEWS DIG",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94b0tBMWF5aUtZZFA2RVRmQUxuZDZfMDcyNkZZN0NnMjZCNTVIdGx3SGtLVDdBQ3RZbDhkZXpBelM0RDZtc0xRZmNETmRHdzlqNjR3cC1Bd1lUU1E1QnJPaE1wUFZtZmc?oc=5"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "items": [
-    {
-     "cat": "金利",
-     "title": "日銀の物価目標“到達”でも喜んでいられない「物価も金利も2％」時代、金融政策に「4つの課題」",
-     "body": "住宅ローンの変動金利や預金の金利に関わるニュースです。変動金利で借りている人は、次の金利見直しの時期を確認しておきましょう。",
-     "src": "ダイヤモンド・オンライン",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HdmlJUVJHQV82UThhMG1NdzRrVVJfR2EwRS13ZWY4bzBZaFl5T2s0WG9mMV9NbXlfeDk5cWwwTWJ3WktZR29PUWJGSmk?oc=5"
-    },
-    {
-     "cat": "NISA",
-     "title": "iDeCo(イデコ)、掛け金枠が12月引き上げ NISAと違いは",
-     "body": "NISA・iDeCoの制度や使い方に関わるニュースです。自分の枠や掛金の設定に影響がないか確認しておきましょう。",
-     "src": "朝日新聞",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9COE05b3N6WlpsY1NVU3hkVm1SeDBUT0doVHJrb3I3Y1ZLRmM1djhabjdaMF92QVlRUS1kYndoWkNPalJoYlZMU2lxMTFsNWM0LS01SUZuT1pDWGFYbmcwalhHTEI3aWs?oc=5"
-    },
-    {
-     "cat": "税金",
-     "title": "人気の「バルミューダ」も返礼品に！～「多摩のふるさと納税」特集",
-     "body": "税金や控除に関わるニュースです。年末調整や確定申告で手取りが変わることがあるので、対象になるか確認しておきましょう。",
-     "src": "TBSラジオ",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWVmJVcFVVY1ZUSlQxZ2l5OEVseUM0Uk00UF9Gdm5ZVWNsLXhQSFhDeWRiclRsTkdJbjhWbDBHWVZpRlZueWFKTVJjdHNPNDJfU0E?oc=5"
-    },
-    {
-     "cat": "不動産",
-     "title": "住宅価格と金利の同時上昇にどう応えるか 住宅ローン減税の軽減効果と課題",
-     "body": "住まいのお金に関わるニュースです。家賃の更新や住宅購入・借り換えを考えている人は、相場の流れを押さえておきましょう。",
-     "src": "TBS NEWS DIG",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVSC1uNnNvdWVCX2VEX3IzWThYbGo2S0VtX0xTR1lXRklfdzZoV01qWnNrRW54QmhFSnRrR1VnQ1B3QTJNSDR3RGE4R2twUHB3RTlXNkNSeENZNmozMklZZ3hqRmZtUkU?oc=5"
-    },
-    {
-     "cat": "キャリア",
-     "title": "奈良県の最低時給と払える時給の上限差わずか9円 賃上げ余力なく",
-     "body": "働き方や収入に関わるニュースです。自分の職種・業界の相場と比べて、年収を見直すきっかけにしましょう。",
-     "src": "産経ニュース",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fTG1pT3I3WF82ZFlLMFFnZHoxUm1qcks5Vk9XR3NsWHh5N2lqZE5aMVBkUWt6aXFqRWh1NW1tWDh5clVaSHhWc3ExR2RxVWNxRnBjSVd4OHFlQmc1N05lNHIxUG1zQWhNUUZEdHdjWlNBbTJnMWc?oc=5"
-    },
-    {
-     "cat": "暮らし",
-     "title": "氷河期世代の正社員率は改善も…賃金と年金水準に広がる格差",
-     "body": "毎日の暮らしと手続きに関わるニュースです。自分に必要な手続きや、家計への影響がないか確認しておきましょう。",
      "src": "TBS NEWS DIG",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94b0tBMWF5aUtZZFA2RVRmQUxuZDZfMDcyNkZZN0NnMjZCNTVIdGx3SGtLVDdBQ3RZbDhkZXpBelM0RDZtc0xRZmNETmRHdzlqNjR3cC1Bd1lUU1E1QnJPaE1wUFZtZmc?oc=5"
     }
