@@ -1,6 +1,53 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "days": [
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "cat": "金利",
+     "title": "コラム：日銀はＦＲＢの利上げに追随し切れるか、師走の日米金融政策イベント＝植野大作氏",
+     "body": "金利や為替は、ローンの返済額や外国資産の評価額に影響します。1日の動きより数か月の流れで見るのがおすすめです。",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDB1NGJ4d0NQY2w1NmY0TjBCMUJ4TDdubFoxMUJXRDdDQVpoa2VNUTJIcXlVeFNWc3F6cDNYR2Y3RmZEa2FGYk1pYTFNLUp1bTdxVmY0U1MzM3o2N2w1WWl6c0ZfVi1PMmgzV2JGaWlMYkdhbjE0TDJsbkMzc25YNkd0ZFJ3UjNkMlZpTGxn?oc=5"
+    },
+    {
+     "cat": "NISA",
+     "title": "28年解禁の暗号資産ETF、NISA対象から除外 政府・与党",
+     "body": "制度の変更は施行日と対象者が大事です。手続きが必要かどうかは金融機関の案内でも確認できます。",
+     "src": "日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16X09OQU5TekZPeExid1FtQTQwQ0xWTmNDZnhmWFNDUURJLWlOX2Z1UjVoYXVoQ2tKUk9iNGVvekU2ZEhSb1EzZmt3Ti12bkt2d2tLOEhFdlZGSDFMTUxmSk1IZVJ5LWlsaUstSQ?oc=5"
+    },
+    {
+     "cat": "税金",
+     "title": "真田邸の土塀修復へ、長野市が支援募集 ふるさと納税制度で費用調達",
+     "body": "税制の変更は、決まってから実際に始まるまで時間があります。いつから・誰が対象かをチェックしておきましょう。",
+     "src": "信濃毎日新聞デジタル",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZSzNQbUxrSjZIaEVMSC1ic3MwNXlwamRLLWdGeFFkVWllTE1GT2ZMRHRadDhDN3Y1a2FEMWJVbmRVY0U2QjJqS0VTclBHT0FHMHVndmtiOEdXSll5dGhsTC1YY0V4ck9iNG5NNmd2RnU?oc=5"
+    },
+    {
+     "cat": "不動産",
+     "title": "住宅ローン変動型金利の上昇相次ぐ 三菱UFJ銀行と三井住友銀行が0.25％引き上げ 3カ月ぶりに12月から",
+     "body": "住宅ローンや家賃は家計の中で一番大きな固定費です。金利タイプごとの返済額の違いも試算しておくと安心です。",
+     "src": "FNNプライムオンライン",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SVExiSk5YelQ0bkFPeTd3TDJSc0pwWk53NnREeUlPRzBiaDdMUzgzcjZyWktFWHotWEpBelROTDJ5a1RDTlRXbWc5WkMydw?oc=5"
+    },
+    {
+     "cat": "キャリア",
+     "title": "10月の有効求人倍率 1.70倍に低下 福井",
+     "body": "賃金や求人の動きは転職のタイミングにも関わります。今の市場価値を知る材料にしましょう。",
+     "src": "NHKニュース",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaanppaElSWVVaMk13TEVoQU5TWUZjZTFiaUFrSjRKRlVFUFNKX09QRDRIcGYzZ1VMbmpybzk5RXZQMHZPbkZDbEdEUmN1OWwxel9qaFp5cnZ6cXVXUzVJ?oc=5"
+    },
+    {
+     "cat": "暮らし",
+     "title": "えさ代・電気代・灯油代にあえぐ観光牧場…20度を超え、12月観測史上最高気温にほっと一息「暖房も極力節電しながらやっている」鳥取・米子市",
+     "body": "物価や社会保険料の変化は手取りに直結します。固定費の見直しとあわせてチェックしておきましょう。",
+     "src": "TBS NEWS DIG",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4NDFfM0NXYm1ITENDa1BXLUhTTEtfa3FSUXU2M2RtaHNZdm1EaWpOeFprdDhXYUdhMkI5OU0yWm9pSGU1U0tYd1VpWnVJUnJEbGFMamFVQQ?oc=5"
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "items": [
@@ -280,53 +327,6 @@
      "body": "物価や社会保険料の変化は手取りに直結します。固定費の見直しとあわせてチェックしておきましょう。",
      "src": "NHKニュース",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mRUE4ckU5akw5S1RrOHdIc1hVdDZ5dHNDaHhBQTlPMVRKc0VSc2xTdmlLNHIxdXJ5LUFmaWU3dmtqQVNaVDlKYWQ5M2RDeFUwbHhxVFluUHY3c1E2emZn?oc=5"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "items": [
-    {
-     "cat": "金利",
-     "title": "「日経平均100万円」は夢物語ではない。日銀出身の投資プロが明かす「驚きの根拠」 | すごい分散投資",
-     "body": "住宅ローンの変動金利や預金の金利に関わるニュースです。変動金利で借りている人は、次の金利見直しの時期を確認しておきましょう。",
-     "src": "ダイヤモンド・オンライン",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpb1R2NVd2NzlFQlE4YjBqS3hCMGZEdlo4aUQyd0EwVERTdnVLNjZocnNGalZtQWU3TnlNdkRHYlNXNGVoQ3NiZVFtNGI?oc=5"
-    },
-    {
-     "cat": "NISA",
-     "title": "5年前に「キヤノン株」を“1000株”購入して、年間配当「10万円→16万円」に増加！ でも税金が「約3万2500円」引かれるため、父は「NISAで買い直したい」と言います。本当にお得なのでしょうか？（ファイナンシャルフィールド）",
-     "body": "NISA・iDeCoの制度や使い方に関わるニュースです。自分の枠や掛金の設定に影響がないか確認しておきましょう。",
-     "src": "Yahoo!ニュース",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02amVpU3ZfMjJSdzBUSVNsWmV3ajBXWWVFZjNObmJWa2VrWTF6NzJHeHFLcWNNWFI5ODhwZHdMNFhiX1NpMnNXVjNYVE1PWlNWY3VrQkFVYkp3QmRBZjFtMHk4dXVSVEJGcXlnQUZvRkRmaG9vWmkxYW9oZUdfY3M?oc=5"
-    },
-    {
-     "cat": "税金",
-     "title": "【さとふるニュースレター】＜関東版＞2026年ふるさと納税人気お礼品ランキング（速報）",
-     "body": "税金や控除に関わるニュースです。年末調整や確定申告で手取りが変わることがあるので、対象になるか確認しておきましょう。",
-     "src": "時事ドットコム",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RUmZqTjlnaEd4V1Y2LWwwa3l1cGNuMFVvaEVSemNSOUJmOEtVbjY2WDhIU1gyRnkxdDR4MnZYV0dYY2ZqMy1EOGJwSV9jZU10enhOOWRDWEpQUzNFNllkOWoyZzNmaEtlSU1v?oc=5"
-    },
-    {
-     "cat": "不動産",
-     "title": "都心の中古マンション価格、13年半ぶり前年割れ 金利上昇で退潮",
-     "body": "住まいのお金に関わるニュースです。家賃の更新や住宅購入・借り換えを考えている人は、相場の流れを押さえておきましょう。",
-     "src": "日本経済新聞",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wNjNYejMwWFlnZVNpTVRDUzVHQXpPWDJPMzV2UUtTY3Fwc1VXQnd6QmJ3OWtGUFZUV3pVOG90YVdydjlHVUpGQjhiQzhyeWJYcGttQm40ekQ5MG9YTnhMVV9wS3lLT010NFU5aQ?oc=5"
-    },
-    {
-     "cat": "キャリア",
-     "title": "イタリアで全国ゼネスト、労組発表で150万人がデモ参加 賃上げと公共サービス拡充を要求",
-     "body": "働き方や収入に関わるニュースです。自分の職種・業界の相場と比べて、年収を見直すきっかけにしましょう。",
-     "src": "NOVAIST",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sSkNPVTRfSXN2UXFqQXVBZGd0cVNqMmZSTk9HQzVjNUxRc2UwbV9qaHZmRnozVDlXMXVQZFYwSEU4SzdkNDJ2amlsOF95TG5vd0xaUEd3VXhHVU5DbUNxQWo5WEZ3UQ?oc=5"
-    },
-    {
-     "cat": "暮らし",
-     "title": "「少子化で年金減」は本当？ 受給アップへの実効5プラン",
-     "body": "毎日の暮らしと手続きに関わるニュースです。自分に必要な手続きや、家計への影響がないか確認しておきましょう。",
-     "src": "日本経済新聞",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jMDQtUWIwcDVONVBobTFMeHhKNnY3QmxIQVpJUEFXbTFvdUpEdzV6MjJWOXhCV1g5a05CMm83bGxtRnd1V3paWG9EVzNQU05oZDJqdGI2c3VGQQ?oc=5"
     }
    ]
   }
