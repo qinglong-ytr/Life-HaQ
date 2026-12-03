@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "days": [
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "cat": "金利",
+     "title": "日銀、追加利上げの公算 物価上振れ抑制、１．５％に―１２月会合",
+     "body": "住宅ローンの変動金利や預金の金利に関わるニュースです。変動金利で借りている人は、次の金利見直しの時期を確認しておきましょう。",
+     "src": "時事ドットコム",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb2lEWVZ2X2pDdHpCeEF6V2lLb1pvSUxEa1JSa2RFbDc0dy1pRXlOdGlyS1c5MGFUUzZ5YWpjY1BEYWRkcDBFdl9XdnNTbzlwN2NLV0RRd0Z0b0FLMmFTVXJZQXI4d1hnUFpOY1F4ZHFCYUlMSXlQSzFFc0d3amJjdGhB?oc=5"
+    },
+    {
+     "cat": "NISA",
+     "title": "はじめに：『こどもNISAの教科書』",
+     "body": "NISA・iDeCoの制度や使い方に関わるニュースです。自分の枠や掛金の設定に影響がないか確認しておきましょう。",
+     "src": "日経BOOKプラス",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QU0dScWJURkp0V3lqMzNjdkpyeHZzdUR6MVl1eXVIOEhxR3U2QkdHVnU0R25lOWJGQnU1V0RHazMwY01FaDJkcDVlRVV4YWV2dTFVU29ranoyVkc5QkxJWHZZVlNrZ2dhaVNHUA?oc=5"
+    },
+    {
+     "cat": "税金",
+     "title": "「消費減税は逆効果」「給付付き控除へ一歩」参院特別委の参考人発言",
+     "body": "税金や控除に関わるニュースです。年末調整や確定申告で手取りが変わることがあるので、対象になるか確認しておきましょう。",
+     "src": "日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wV1RRZ0NGdjdDTnRkVG5tX1dSWjdUZXR0SUVCMURFZExKVUktSzRwdnBZWlV0SUtpVkFEMUtaZllXMkdLLVdKbDJRVnd3WkhMb29ybU52S2ZKVG1YeGFtMGQzQkpXUC1uVkFDRA?oc=5"
+    },
+    {
+     "cat": "不動産",
+     "title": "【金利上昇局面で変わる「住宅ローン」勢力図】ネット銀行とメガバンクの金利に逆転現象！地銀も人気化、フラット35は選択肢に入るのか？ 各行の最新金利をモゲチェック・塩澤崇氏が解説",
+     "body": "住まいのお金に関わるニュースです。家賃の更新や住宅購入・借り換えを考えている人は、相場の流れを押さえておきましょう。",
+     "src": "マネーポストWEB",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBTVhoNlFrZGRpZnhNaVl6S3RtV0RieXNpb3hTd3o3RDFsS2ZqM0FEZERaMFhfclU1MjNWZTlfeFY0OVFpckc4?oc=5"
+    },
+    {
+     "cat": "キャリア",
+     "title": "ジャパネットHD、正社員15%賃上げ AIなど専門スキル手当",
+     "body": "働き方や収入に関わるニュースです。自分の職種・業界の相場と比べて、年収を見直すきっかけにしましょう。",
+     "src": "日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZNHhaSGRwcnV0eWJ0dGticlRydlBQdHNEeUZoTm9LV2JoNkJFeDFMT3FQa3RmVFpHQzBBRDBkUzl0TGdfM1BoTzA3OGs2ZEp0NmtQdDJhYW9FNE0xNld0b3F5MGRKWDc0MFg1bQ?oc=5"
+    },
+    {
+     "cat": "暮らし",
+     "title": "阿南市 マイナンバーカード手続きを一部の郵便局に委託 徳島",
+     "body": "毎日の暮らしと手続きに関わるニュースです。自分に必要な手続きや、家計への影響がないか確認しておきましょう。",
+     "src": "NHKニュース",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82bEM0dnl5QkxEMTlTczlVOHEtbjFjZEc4UjdBUFQ1ekUtc1JkTVlvQVYyRG5yMmVRQXVBanJPaWlDel84blRZQTdPRzAxamZReG1kMnE1ekQxMnlRZGFz?oc=5"
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "items": [
@@ -280,53 +327,6 @@
      "body": "毎日の暮らしと手続きに関わるニュースです。自分に必要な手続きや、家計への影響がないか確認しておきましょう。",
      "src": "朝日新聞",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GclgyTlM0aXBtQ0NpSk1BTTRJclpsZ3ZHa1Y2SDZ0UzdHR2RfdGkyZk1PTUgyOW55OE1ISWFfWG02cnpJcERGRzhva18wNVp3ZGg3Y0w0aHdFNVpz?oc=5"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "items": [
-    {
-     "cat": "金利",
-     "title": "日銀利上げでも円安地獄が終わらない…住宅ローンは苦しいのになぜ円は買われない？",
-     "body": "金利や為替は、ローンの返済額や外国資産の評価額に影響します。1日の動きより数か月の流れで見るのがおすすめです。",
-     "src": "ダイヤモンド・オンライン",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mc3hPcTMwMWwyUndhVzBtRWhrd0lSSHh1eWVJRmJDYzFKM1VqSXVwamFuNUJzdEJuTVBZQ2RUU2NvRi1RQ1p2eUdSUFNUeEpVTUswLV9n?oc=5"
-    },
-    {
-     "cat": "NISA",
-     "title": "保護者の悩み「教育資金」どうする？ 2027年1月開始の「こどもNISA」メリットとリスク【こどものミライ】",
-     "body": "制度の変更は施行日と対象者が大事です。手続きが必要かどうかは金融機関の案内でも確認できます。",
-     "src": "TBS NEWS DIG",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UQ3pvek42TDJFVnJEdmU3a1l0Ry1wNlRsMTV5YTFrRnFQaXdvOWhUOE1Pd1NnZlVQMVNzX2w1UjNRRGtWRzR0MFRlLU5kUExxSXVKeGs2UHNDdk12cnVuODlVMlRkdHc?oc=5"
-    },
-    {
-     "cat": "税金",
-     "title": "ふるさと納税返礼品の“イクラ”確保できず…『秋サケの記録的不漁』とイクラ高騰が原因～申し込み630件すべて発送断念→別の返礼品か返金で対応〈北海道浦幌町〉",
-     "body": "税制の変更は、決まってから実際に始まるまで時間があります。いつから・誰が対象かをチェックしておきましょう。",
-     "src": "FNNプライムオンライン",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Bb0lLanlnUXVzUU02WlVKZlZjZ2NxQWM1YkpBNjFFbDktMUVQYi02UkdSZ1ZVYjE3aVljTjliRndnYVM1U3diUmd2MDBXUQ?oc=5"
-    },
-    {
-     "cat": "不動産",
-     "title": "米住宅価格指数、9月は前月比横ばい 金利上昇で需要鈍化＝ＦＨＦＡ",
-     "body": "住宅ローンや家賃は家計の中で一番大きな固定費です。金利タイプごとの返済額の違いも試算しておくと安心です。",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YQVhkV2tfU04wZ2NsajVCTEoxa2xRcXNXSDNHSFZTRThSeHZnanlOSWI3bTUzd2VFdGJmc3c0TW9ySl9WLUU2WG5jV2RWc0ZwQ1dJZ2hzdy01NmNUaWlhVWJ5NlNaZVQ1SDBJNVhPSF9mM0lDcTlpenNOTEJQQQ?oc=5"
-    },
-    {
-     "cat": "キャリア",
-     "title": "最低賃金上乗せ10年で1件、半数の協定適用困難 UAゼンセン審議入り",
-     "body": "賃金や求人の動きは転職のタイミングにも関わります。今の市場価値を知る材料にしましょう。",
-     "src": "日本経済新聞",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12VFJiVEJWVGs0TGM2SGxFRW9UOW1tUEZiR21tcHo0OHppS254UUROY3BUTzZ6UlRnVmdwRkM1bFFWZ1BVWkNZRDFlRThSUUV6WXFKSzlSUkg1SDNWRzJGSVBMWFZLbHJ5WXE3Vg?oc=5"
-    },
-    {
-     "cat": "暮らし",
-     "title": "10月の富山市の消費者物価指数 過去最高更新",
-     "body": "物価や社会保険料の変化は手取りに直結します。固定費の見直しとあわせてチェックしておきましょう。",
-     "src": "NHKニュース",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mRUE4ckU5akw5S1RrOHdIc1hVdDZ5dHNDaHhBQTlPMVRKc0VSc2xTdmlLNHIxdXJ5LUFmaWU3dmtqQVNaVDlKYWQ5M2RDeFUwbHhxVFluUHY3c1E2emZn?oc=5"
     }
    ]
   }
