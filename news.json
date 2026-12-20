@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "days": [
+  {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "cat": "金利",
+     "title": "【金利上昇・17業種への影響を大予測】マネーの流れは金利復活でどう変わる？企業の競争や投資にどう響くのか？",
+     "body": "住宅ローンの変動金利や預金の金利に関わるニュースです。変動金利で借りている人は、次の金利見直しの時期を確認しておきましょう。",
+     "src": "ダイヤモンド・オンライン",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5COC1CWUxwLXl5bXd6SUQwZmJkWE8wcllWT2Vsb2QzLWo5cV9jZXpBU2stVVF5cVZhVldKU3Q0QUw4NVNseXZlZ2VmTjA?oc=5"
+    },
+    {
+     "cat": "税金",
+     "title": "ふるさと納税、川崎市や世田谷区は赤字100億円超 続く財源争奪戦",
+     "body": "税金や控除に関わるニュースです。年末調整や確定申告で手取りが変わることがあるので、対象になるか確認しておきましょう。",
+     "src": "朝日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91cGZJYngtd2VQVWsyUm5xdk11T1o3SzBvaVBPc0FkMjZNYjZnTzRCUURTSUFKSWMwR2JpZzZxWFlRUk5NaFE2bFVLMGtpelR1V3J5ZnUwQk94d0JYOVB2RWhWRFM1cjQ?oc=5"
+    },
+    {
+     "cat": "不動産",
+     "title": "住宅ローン「5年」「125％」ルール廃止の動き広がるか、金利上昇で変わるルール",
+     "body": "住まいのお金に関わるニュースです。家賃の更新や住宅購入・借り換えを考えている人は、相場の流れを押さえておきましょう。",
+     "src": "産経ニュース",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOTHRiM0RLdFFoUWxtMkxWNTlpZmVlMWxhNVJlY1laeVNQTlI1VFZjZ2Y5WkhUVG81NjEycVl0WDVubExBeHE1NEI3dmxsZ2U2ckt6SWFLTXQta3cxZms1ZzRSOVgybE83TGFUeTNPUTVPRXlTTVE?oc=5"
+    },
+    {
+     "cat": "キャリア",
+     "title": "「外国人職員がいなければ回らない」介護現場、賃上げへの切実な願い",
+     "body": "働き方や収入に関わるニュースです。自分の職種・業界の相場と比べて、年収を見直すきっかけにしましょう。",
+     "src": "朝日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xel93MnkyTDN2MVRHaDl0VlpCZTNLRUUtLWphcDdwZjlaRW43eFJ4cGJLMUZsaHgyNUtJcVBwMGRMQmd4OUdORURZVWRKSWtXNEI2X0VseG56REZnanhZdzlHaGdxeGM?oc=5"
+    },
+    {
+     "cat": "暮らし",
+     "title": "冬の電気代で1カ月に7000円も差がつく…電気ストーブよりずっとコスパ良く部屋全体を暖める｢最強の家電｣",
+     "body": "毎日の暮らしと手続きに関わるニュースです。自分に必要な手続きや、家計への影響がないか確認しておきましょう。",
+     "src": "PRESIDENT Online（プレジデントオンライン）",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92WFpXOFNpc2lNYjZObHVCbTRldEpvd0VDaFpJbWNRUE1sWDFXbFRVNjR6b25SZFNyZWJrdExSQVFpWlRqbTRqRzUyNTJDWXM?oc=5"
+    },
+    {
+     "cat": "金利",
+     "title": "社説：日銀が追加利上げ 物価安定へ問われる手腕",
+     "body": "金利や為替は、ローンの返済額や外国資産の評価額に影響します。1日の動きより数か月の流れで見るのがおすすめです。",
+     "src": "毎日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01SDlFV3FGUFBoUEExWnA0MWtTUVJDenlUd29XMVN1ZmU1Y1A0eHh4a3lLaHRPU1pNOU5CQ1dMV0ZrMVljZ0FoY0VlS1BTX09sbDhNZURKdElzZVl2cTNrTzdOQWhSZVp1?oc=5"
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "items": [
@@ -280,53 +327,6 @@
      "body": "物価や社会保険料の変化は手取りに直結します。固定費の見直しとあわせてチェックしておきましょう。",
      "src": "ダイヤモンド・オンライン",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4MGZNZ3BOdEV3TGVsV2c2NFIxdGsxWlEtdEZIYnV6dEtJLXp4MDRWNHhTYkFvMUFnblU4VjFXRUtvM1ZnMnpWLTkwY2M?oc=5"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "items": [
-    {
-     "cat": "金利",
-     "title": "住宅ローン金利、崩れる「年2回改定」 日銀利上げ加速で銀行対応に差",
-     "body": "住宅ローンの変動金利や預金の金利に関わるニュースです。変動金利で借りている人は、次の金利見直しの時期を確認しておきましょう。",
-     "src": "日本経済新聞",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrX0tSdno4Z0F4bUlKNkNZMFp5Wkl6X3k3XzJGQnRZaG5tMWNESm1YMzFWVXVfZDBUNUU2NUp5V3NNYjRVNG9Tdm5hU3FXcGFNNl9LZ2g0RndZWUxSRk1iWU1tLVNxdWw3X3RYLQ?oc=5"
-    },
-    {
-     "cat": "NISA",
-     "title": "NISA口座で人気の｢投資信託ランキング｣トップ10！ 12/7～12/11に楽天証券のNISA口座(つみたて投資枠＋成長投資枠)で買われた投資信託ランキングを公開",
-     "body": "NISA・iDeCoの制度や使い方に関わるニュースです。自分の枠や掛金の設定に影響がないか確認しておきましょう。",
-     "src": "ダイヤモンド・オンライン",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQRlp3M3haZWM2RU8wS0hsY3JIQmN0ZktGazlvNWEtYldkamw1REdsbWVxTUhnejA4R1Jpb3FzMkNQUGpjUjhpUW8wb2cwVnJtcFBZ?oc=5"
-    },
-    {
-     "cat": "税金",
-     "title": "みやき町のふるさと納税除外で第三者委報告書 「構造的リスク」指摘 [佐賀県]",
-     "body": "税金や控除に関わるニュースです。年末調整や確定申告で手取りが変わることがあるので、対象になるか確認しておきましょう。",
-     "src": "朝日新聞",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaURya0QweDNYTXI3NE1kbGIxMjdYUkRVR1ZpQXJ1cFNyWWZYa1BfeEIxYi1GZDdHMm1UWUoweDlneHBkWElJR2pzV1lOUDFYWHR0cWRGcGlDYWNBQ2ZNT0h4dTF0NFhUTXRqc0Vhbm5IVzMyVmVWei1FUmZqOGVOOV9KLWRndw?oc=5"
-    },
-    {
-     "cat": "不動産",
-     "title": "住宅ローン金利 動向に注意…日銀利上げ 返済額・残高影響も",
-     "body": "住まいのお金に関わるニュースです。家賃の更新や住宅購入・借り換えを考えている人は、相場の流れを押さえておきましょう。",
-     "src": "読売新聞",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ja2dlS0pGVkJMUGpsYVp4QmhFT19LejNjaFAzZTBUdWJfWmZBMXVUb0RkTGpLV3lUSDZVdUVzM3pmWmU0TXNUVkpOTnRBeFdrYnNONUFaTm1HRzBaZGFrQw?oc=5"
-    },
-    {
-     "cat": "キャリア",
-     "title": "賃上げ促進税制とは 大企業向けは2025年度末に廃止",
-     "body": "働き方や収入に関わるニュースです。自分の職種・業界の相場と比べて、年収を見直すきっかけにしましょう。",
-     "src": "日本経済新聞",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JY3NVSUwySEJBdnA0cmhkLWdfWTV3Ynkyd1NSQnA0cDBfMXlQVFotN1BCT3JsUXFqWEd1VlUyN3J1RndlWC02RnM0TWxHamdwYVY5dDJoQ0RITWpvVmNiQ1ZjZ1VfQlhsWVNETQ?oc=5"
-    },
-    {
-     "cat": "暮らし",
-     "title": "米金融大手でシステム障害、年金口座が使えず サイバー攻撃の可能性",
-     "body": "毎日の暮らしと手続きに関わるニュースです。自分に必要な手続きや、家計への影響がないか確認しておきましょう。",
-     "src": "日本経済新聞",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45YUY2eWpia2cyZE04MG5EQUZGNEFMeWtBV19aQUpQUzYzMWlfVzZqS1VZS0gxekxwQnE2ZUV5V04zQlp3dER4S2wzQk9PMG1ZZl90aDZlNXEwVFJtTU1CVVVyWkRhOFBiNG9jUw?oc=5"
     }
    ]
   }
