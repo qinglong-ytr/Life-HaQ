@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "days": [
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "cat": "金利",
+     "title": "日銀10月会合、政策金利を「早く中立水準に」と複数意見－議事要旨 フォトギャラリー | TBS CROSS DIG with Bloomberg",
+     "body": "住宅ローンの変動金利や預金の金利に関わるニュースです。変動金利で借りている人は、次の金利見直しの時期を確認しておきましょう。",
+     "src": "TBS NEWS DIG",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiUnU0WTQzUlpyamlRMlFFQUdRMS0yOG5VeGpZS1pmSzZCWF9UNVFoQlVHVU1UclYtYVBnZG9MY2JpMGdnb3NvTFNGS3AxSUJNa0FfRzNnaUlKMEVmeTNRUE9NVGlMVDFHdERmcmZucHZ5S3FhTk9FQ1UyU0g?oc=5"
+    },
+    {
+     "cat": "NISA",
+     "title": "「ゼロカン」で0歳デビュー、こどもNISAでファン開拓 投信紅白歌合戦③",
+     "body": "NISA・iDeCoの制度や使い方に関わるニュースです。自分の枠や掛金の設定に影響がないか確認しておきましょう。",
+     "src": "日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBob2EwLWs5RTk2Z1U3SE5SN3NteVZNTzk3RmlVZEpDTGNuUnAzb25ZMjh3VUlkX1IzZ3B2MEZyT2swaVh3N2NCT2tNTjBtQXFPdDBjN09XOE1ya1Bjd0ZTYlgtX1A3bjF3akloMmUyYjhWOWxtX1RkSmd5T2JTQQ?oc=5"
+    },
+    {
+     "cat": "税金",
+     "title": "ふるさと納税返礼品「アワビ」韓国産と表示せず「オリーブアワビ」として販売…農林水産省が香川県三豊市の水産業者に不適正表示の改善指導",
+     "body": "税金や控除に関わるニュースです。年末調整や確定申告で手取りが変わることがあるので、対象になるか確認しておきましょう。",
+     "src": "TBS NEWS DIG",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pVUs1Zzhsencyd3F3VU1vNE1LUDJWTjBWNVdwR0szY1gzQnJtbU53eHFPRm9LNGNrdVRaMERJb19hVzZ6dm94cEd4RWlkMXhvZFpTaEJuUQ?oc=5"
+    },
+    {
+     "cat": "不動産",
+     "title": "住宅ローン返済額が大きい家計ほど投資も多いのか 月20万円以上返済世帯の所得と資産の実態",
+     "body": "住まいのお金に関わるニュースです。家賃の更新や住宅購入・借り換えを考えている人は、相場の流れを押さえておきましょう。",
+     "src": "TBS NEWS DIG",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pSW1SajNuWFp3ZjdyNUFhNm5YM2VSXzl2T3k3cGtGd3ZIRG8tZjZlUUE2cXBpY2ZzTzFhWUJqN0dna2huTnNlN1hDQzlFNEN0N3p0eXlHV0NCNnk0WW52RlV1d1ZfQi1TYThGYkdSdTBkdUgx?oc=5"
+    },
+    {
+     "cat": "キャリア",
+     "title": "10％以上の賃上げ要求へ 非正規労働者の春闘「一緒に声を」",
+     "body": "働き方や収入に関わるニュースです。自分の職種・業界の相場と比べて、年収を見直すきっかけにしましょう。",
+     "src": "毎日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UQXZVVGduUVBYZ2NXdy1NTDNLQlljS2dtSVRyZzZKdHpZTjdSUHVqMHVEUzh0RTQzV3p5enJCc1hfRHJwWmpxYWxXLVhZeXBQOVhYYWFKQTZQcDBwTE1Da3dOS1FnYjhm?oc=5"
+    },
+    {
+     "cat": "暮らし",
+     "title": "東京消費者物価は18カ月ぶり3%台、3月の日銀利上げ正当化の見方も フォトギャラリー | TBS CROSS DIG with Bloomberg",
+     "body": "毎日の暮らしと手続きに関わるニュースです。自分に必要な手続きや、家計への影響がないか確認しておきましょう。",
+     "src": "TBS NEWS DIG",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCZ0pURVJRdS1IeHFPSVhXREJDQjBzYWlWN3VUcTNsQTVIODNQc1c0X0xDcV96eGU1Ny02Qzhod1k0SjBpbm1vVzI3YnJWQ2NhN1dKSnkxT2JKcVZsaU9vNG40S2ljRlNTam5DbFVrWmRLX0tPb3NLM1hieHc?oc=5"
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "items": [
@@ -280,53 +327,6 @@
      "body": "金利や為替は、ローンの返済額や外国資産の評価額に影響します。1日の動きより数か月の流れで見るのがおすすめです。",
      "src": "毎日新聞",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01SDlFV3FGUFBoUEExWnA0MWtTUVJDenlUd29XMVN1ZmU1Y1A0eHh4a3lLaHRPU1pNOU5CQ1dMV0ZrMVljZ0FoY0VlS1BTX09sbDhNZURKdElzZVl2cTNrTzdOQWhSZVp1?oc=5"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "items": [
-    {
-     "cat": "金利",
-     "title": "NYダウ終値 600ドル超値上がりで3日続伸 円相場は日銀利上げも円高に進まず",
-     "body": "金利や為替は、ローンの返済額や外国資産の評価額に影響します。1日の動きより数か月の流れで見るのがおすすめです。",
-     "src": "TBS NEWS DIG",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zcjdlbmZ1TXNRTHJRY25MQVNHVVRncW03OVNSMzJEZEh1QlhQYzVfaWFIRzBnZkI4OVJQR3BYN202eDJOa2pNSHJ4WE1ieDJ3S0xPM3JKOA?oc=5"
-    },
-    {
-     "cat": "NISA",
-     "title": "NISAで人気の「中国株」ランキング【2026年12月】楽天証券の「NISA口座(成長投資枠)」で買われている「中国株」の買付金額＆保有残高ランキングを発表！",
-     "body": "制度の変更は施行日と対象者が大事です。手続きが必要かどうかは金融機関の案内でも確認できます。",
-     "src": "ダイヤモンド・オンライン",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1peVJGeWlwVWJMRENSRVdkbW1nVmVaTXJvQXZIUzF4clp0aUFqalFURnVIV2psUS1FbmlLZHlxRlJxajg5blFicXFJNGt5aENKVEg0?oc=5"
-    },
-    {
-     "cat": "税金",
-     "title": "ふるさと納税「明日届く返礼品」の人気ランキング！【2026年12月版】牛肉やホタテ、カニなど、最短翌日に届く返礼品は“年末年始のごちそう”におすすめ！",
-     "body": "税制の変更は、決まってから実際に始まるまで時間があります。いつから・誰が対象かをチェックしておきましょう。",
-     "src": "ダイヤモンド・オンライン",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjclpGbkhQMmFVQmtRM2xRUVloSEc4dTQtUmk0bE9EZndJT3pjaEE3c1FkWjcwUTh4SS1zSkdfSmpSZ3BDUlVzTm1XMTNJeDVDTmlr?oc=5"
-    },
-    {
-     "cat": "不動産",
-     "title": "【日銀追加利上げ】住宅ローンを「変動金利」で借りた人に、これから起きること",
-     "body": "住宅ローンや家賃は家計の中で一番大きな固定費です。金利タイプごとの返済額の違いも試算しておくと安心です。",
-     "src": "ダイヤモンド・オンライン",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hZ1VKM04wcmNEMHUwNFhkcEh1dFMtd2YxLTNpLXh1cndEVXp6THJoQ1BVTHFKQnZsTERaaURvamNZR0VOblN0V3FqOVY?oc=5"
-    },
-    {
-     "cat": "キャリア",
-     "title": "全トヨタ労連が“7年ぶり”に具体的要求目標を明示 来年の春闘で月額1万5000円ベア目指す 物価高による実質賃金の低下などを背景に | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web",
-     "body": "賃金や求人の動きは転職のタイミングにも関わります。今の市場価値を知る材料にしましょう。",
-     "src": "TBS NEWS DIG",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40YTRxZ1RuM3JQVmtHd2JnQkMyaDZTdkxlVTRtUGo3Z1VBcjNpUlozbDhKdG5mZUptd1YtMTBRY05rd1NGeEtlLWdXSENWekFORU05elkwZEtOUQ?oc=5"
-    },
-    {
-     "cat": "暮らし",
-     "title": "東京消費者物価は４カ月ぶりに伸び縮小、補助金再開でエネルギー鈍化 フォトギャラリー | TBS CROSS DIG with Bloomberg",
-     "body": "物価や社会保険料の変化は手取りに直結します。固定費の見直しとあわせてチェックしておきましょう。",
-     "src": "TBS NEWS DIG",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc2pWUGZGMHJJMm5oa09WQ0hLb2VfWmp1dU8tN2dfYjVDeXcyU2UwdDJuNlNEV0VaeFZsdW1pMlJUV1RrRXk5WVJwU05rYUZCQklPa1NsSkRwQVBRUTB3aDJ5cGJLbUdnT2p5eDFCVWZRUzdWN3FnZ1lIOGJBVkVhNnIzdXhSSWM?oc=5"
     }
    ]
   }
