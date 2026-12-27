@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "days": [
+  {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "cat": "金利",
+     "title": "◎長期金利、３０年ぶり３％台＝財政警戒、日銀利上げ観測で",
+     "body": "金利や為替は、ローンの返済額や外国資産の評価額に影響します。1日の動きより数か月の流れで見るのがおすすめです。",
+     "src": "時事通信ニュース",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TSzh2YUFTWHJyVVhHajRGMGJFUEVFVEFCb2ZXMVBIU2ZQc2pXUW1CRENpSXVyaHEtQnloMnJHQlhfdUxMc3pxTm9pa3AxbHUyeW8xMjJhQnFONzVVN2c?oc=5"
+    },
+    {
+     "cat": "NISA",
+     "title": "NISAでの年初一括投資、高収益の可能性が高い？ 積み立てと比較",
+     "body": "制度の変更は施行日と対象者が大事です。手続きが必要かどうかは金融機関の案内でも確認できます。",
+     "src": "朝日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMTldNbHNPeXExRk15ODc0WjJIcEdjRmtOczlaajRqWWhnLVhQbjNSUG45RVBIdFQtbFdGMHJZUVVTTncyZ0FsSVdfMEJReUU0ekpKS2ttMXZLR0MzMDlJZmUwZXJmSnc?oc=5"
+    },
+    {
+     "cat": "暮らし",
+     "title": "画像 | 自宅の電気代はここ10年｢月200〜300円台｣――稲垣えみ子氏の｢昼はカフェ､夜は湯たんぽ｣の冬",
+     "body": "物価や社会保険料の変化は手取りに直結します。固定費の見直しとあわせてチェックしておきましょう。",
+     "src": "東洋経済オンライン",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mbkFUZVpRcXNkaFNiQlhuUWloMWY0QnlMZkktVTlxV1JLa0NXZWZKSzBLRGluMHk1OVlPSHJGdzYxNU9fUE4wdXdxWTR2dDBHOHJVTFZsMA?oc=5"
+    },
+    {
+     "cat": "金利",
+     "title": "2027年の視点：住宅価格下落リスクと金利上昇、家計への影響を読む＝大槻奈那氏",
+     "body": "住宅ローンの変動金利や預金の金利に関わるニュースです。変動金利で借りている人は、次の金利見直しの時期を確認しておきましょう。",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVUJfVkxzOS1wN1BfWTVNQ1E2Z2VOWXhiN0xoN3VlWVVySlJieDN3VmJuU0RFUk4zSlluMDZTcDNBYWF5X283Zy1HTHhUbnpYV3FtdFY5TDBzTXdNTnhnUzhJSi03bGR2d3Vfd3ZvLWVsbV9OOEQ3Z1QzNHZFY1F5UUJvdFJzSnEyOXVMMkR3?oc=5"
+    },
+    {
+     "cat": "NISA",
+     "title": "NISA口座で人気の｢投資信託ランキング｣トップ10！ 12/21～12/25に楽天証券のNISA口座(つみたて投資枠＋成長投資枠)で買われた投資信託ランキングを公開",
+     "body": "NISA・iDeCoの制度や使い方に関わるニュースです。自分の枠や掛金の設定に影響がないか確認しておきましょう。",
+     "src": "ダイヤモンド・オンライン",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FR2tXeUxqOVViUWdKRmVCVWwzU0MxWkRqd3Q0ckwwMy0zWGF1ZktuNlVvT0xSMmU2by1SODFEaVUzS2tjeU9FaU56dUM4NmR1YjJF?oc=5"
+    },
+    {
+     "cat": "暮らし",
+     "title": "12月の東京都区部消費者物価指数、総合は前年同月比3.1％上昇 2026年平均は2.0％上昇",
+     "body": "毎日の暮らしと手続きに関わるニュースです。自分に必要な手続きや、家計への影響がないか確認しておきましょう。",
+     "src": "共同通信PRワイヤー",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfMnN0NWl1SUMySGpMVVktWVdTU1VqaVlJNjIwWlpYX1pYZExLVE5lTjlNV3R2MTFkSElPY2VIOU1pYkl2RzFzb3d5WnpScjVydktrZzdiSQ?oc=5"
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "items": [
@@ -280,53 +327,6 @@
      "body": "物価や社会保険料の変化は手取りに直結します。固定費の見直しとあわせてチェックしておきましょう。",
      "src": "TBS NEWS DIG",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdlRCQ0pidjV6RGtUZV9yc21nQUt2NEM2dFBpUGNHSVpsNjN1QkFOWEE1Um94UHhNMGtteEU0alJ0ZmdwUGF6Z0hfUFR4Wm5lamx5NlhXM0FBRUtPT1haOXZhN2NILUdjb2MxNURGRnVaeFVlSUgwdngtNWtjdWhhdU9SZGZKUTA?oc=5"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "items": [
-    {
-     "cat": "金利",
-     "title": "【金利上昇・17業種への影響を大予測】マネーの流れは金利復活でどう変わる？企業の競争や投資にどう響くのか？",
-     "body": "住宅ローンの変動金利や預金の金利に関わるニュースです。変動金利で借りている人は、次の金利見直しの時期を確認しておきましょう。",
-     "src": "ダイヤモンド・オンライン",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5COC1CWUxwLXl5bXd6SUQwZmJkWE8wcllWT2Vsb2QzLWo5cV9jZXpBU2stVVF5cVZhVldKU3Q0QUw4NVNseXZlZ2VmTjA?oc=5"
-    },
-    {
-     "cat": "税金",
-     "title": "ふるさと納税、川崎市や世田谷区は赤字100億円超 続く財源争奪戦",
-     "body": "税金や控除に関わるニュースです。年末調整や確定申告で手取りが変わることがあるので、対象になるか確認しておきましょう。",
-     "src": "朝日新聞",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91cGZJYngtd2VQVWsyUm5xdk11T1o3SzBvaVBPc0FkMjZNYjZnTzRCUURTSUFKSWMwR2JpZzZxWFlRUk5NaFE2bFVLMGtpelR1V3J5ZnUwQk94d0JYOVB2RWhWRFM1cjQ?oc=5"
-    },
-    {
-     "cat": "不動産",
-     "title": "住宅ローン「5年」「125％」ルール廃止の動き広がるか、金利上昇で変わるルール",
-     "body": "住まいのお金に関わるニュースです。家賃の更新や住宅購入・借り換えを考えている人は、相場の流れを押さえておきましょう。",
-     "src": "産経ニュース",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOTHRiM0RLdFFoUWxtMkxWNTlpZmVlMWxhNVJlY1laeVNQTlI1VFZjZ2Y5WkhUVG81NjEycVl0WDVubExBeHE1NEI3dmxsZ2U2ckt6SWFLTXQta3cxZms1ZzRSOVgybE83TGFUeTNPUTVPRXlTTVE?oc=5"
-    },
-    {
-     "cat": "キャリア",
-     "title": "「外国人職員がいなければ回らない」介護現場、賃上げへの切実な願い",
-     "body": "働き方や収入に関わるニュースです。自分の職種・業界の相場と比べて、年収を見直すきっかけにしましょう。",
-     "src": "朝日新聞",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xel93MnkyTDN2MVRHaDl0VlpCZTNLRUUtLWphcDdwZjlaRW43eFJ4cGJLMUZsaHgyNUtJcVBwMGRMQmd4OUdORURZVWRKSWtXNEI2X0VseG56REZnanhZdzlHaGdxeGM?oc=5"
-    },
-    {
-     "cat": "暮らし",
-     "title": "冬の電気代で1カ月に7000円も差がつく…電気ストーブよりずっとコスパ良く部屋全体を暖める｢最強の家電｣",
-     "body": "毎日の暮らしと手続きに関わるニュースです。自分に必要な手続きや、家計への影響がないか確認しておきましょう。",
-     "src": "PRESIDENT Online（プレジデントオンライン）",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92WFpXOFNpc2lNYjZObHVCbTRldEpvd0VDaFpJbWNRUE1sWDFXbFRVNjR6b25SZFNyZWJrdExSQVFpWlRqbTRqRzUyNTJDWXM?oc=5"
-    },
-    {
-     "cat": "金利",
-     "title": "社説：日銀が追加利上げ 物価安定へ問われる手腕",
-     "body": "金利や為替は、ローンの返済額や外国資産の評価額に影響します。1日の動きより数か月の流れで見るのがおすすめです。",
-     "src": "毎日新聞",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01SDlFV3FGUFBoUEExWnA0MWtTUVJDenlUd29XMVN1ZmU1Y1A0eHh4a3lLaHRPU1pNOU5CQ1dMV0ZrMVljZ0FoY0VlS1BTX09sbDhNZURKdElzZVl2cTNrTzdOQWhSZVp1?oc=5"
     }
    ]
   }
